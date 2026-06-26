@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>JARVIS</title>
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="backgroundGlow"></div>
+
+<div id="jarvis">
+
+<header>
+
+<h1>JARVIS</h1>
+
+<div id="status">
+
+<span id="statusDot"></span>
+
+ONLINE
+
+</div>
+
+</header>
+
+<section id="messages">
+
+<div class="assistant">
+
+Good evening.
+
+How may I assist you today?
+
+</div>
+
+</section>
+
+<footer>
+
+<input
+id="userInput"
+placeholder="Ask JARVIS anything..."
+autocomplete="off">
+
+<button id="sendButton">
+
+SEND
+
+</button>
+
+<button id="voiceButton">
+
+🎤
+
+</button>
+
+</footer>
+
+</div>
+
+<script src="config.js"></script>
+<script src="memory.js"></script>
+<script src="voice.js"></script>
+<script src="ai.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+
+</body>
